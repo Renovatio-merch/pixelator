@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Pixelator</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      max-width: 700px;
+      margin: auto;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 10px;
+    }
+
+    #canvas {
+      image-rendering: pixelated;
+      border: 1px solid #ccc;
+      margin-top: 20px;
+      max-width: 100%;
+    }
+
+    .controls {
+      margin-top: 15px;
+      text-align: left;
+    }
+
+    .download-btn {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      background: #3498db;
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .download-btn:hover {
+      background: #2980b9;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Image Pixelator</h1>
